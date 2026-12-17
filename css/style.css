@@ -15,7 +15,7 @@ body {
   padding: 10px;
   font-family: "Pixelify Sans", monospace;
   color: rgb(245, 183, 107);
-  background-image: url("/assets/wallpaplight.png");
+  background-image: url("../assets/wallpaplight.png");
 }
 button, input { font: inherit; color: inherit; }
 button { cursor: pointer; -webkit-tap-highlight-color: transparent; touch-action: manipulation; }
