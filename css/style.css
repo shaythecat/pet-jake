@@ -241,23 +241,23 @@ button:focus-visible, input:focus-visible { outline: 3px solid rgb(255, 191, 232
 
 /* normal cinnamoroll cursor */
 body {
-  cursor: url("/assets/normalselect.gif"), auto;
+  cursor: url("../assets/normalselect.gif"), auto;
 }
 
 /* cinnamoroll cursor for links and buttons */
 a, button, input[type="button"], input[type="submit"] {
-  cursor: url("/assets/linkselect.gif"), pointer;
+  cursor: url("../assets/linkselect.gif"), pointer;
 }
 
 /* cinnamoroll cursor for text areas */
 input, textarea {
-  cursor: url("/assets/handwriting.gif"), text;
+  cursor: url("../assets/handwriting.gif"), text;
 }
 
 /* cinnamoroll cursor on the nintendo dd top screen */
 .shell.top,
 .shell.top * {
-  cursor: url("/assets/normalselect.gif"), auto !important;
+  cursor: url("../assets/normalselect.gif"), auto !important;
 }
 
 /* déco */
